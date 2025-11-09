@@ -25,7 +25,7 @@ void main() => runApp(MaterialApp(
         'Good Morning',
         style: TextStyle(
           fontSize: 28,
-          color: Colors.brown,
+          color: Colors.blue,
           fontWeight: FontWeight.w600,
           letterSpacing: 1.5,
           shadows: [
